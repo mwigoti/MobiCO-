@@ -1,0 +1,143 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>MobiCO₂ - Track</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex size-full min-h-screen flex-col bg-[#162013] dark group/design-root overflow-x-hidden" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#2e4328] px-10 py-3">
+          <div class="flex items-center gap-4 text-white">
+            <div class="size-4">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </div>
+            <div class="flex items-center gap-2">
+                    <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">MobiCO<span class="align-sub text-sm">2</span></h2>
+                    <span class="bg-yellow-500 text-black text-xs font-semibold px-2 py-0.5 rounded-full">Coming Soon</span>
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <div class="flex items-center gap-9">
+              <a class="text-white text-sm font-medium leading-normal" href="home.html">Home</a>
+              <a class="text-white text-sm font-medium leading-normal" href="leaderboard.html">Achievements</a>
+              <a class="text-white text-sm font-medium leading-normal" href="trade.html">Trade</a>
+            </div>
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-[#2e4328] text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+            >
+              <div class="text-white" data-icon="Bell" data-size="20px" data-weight="regular">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                  <path
+                    d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"
+                  ></path>
+                </svg>
+              </div>
+            </button>
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2xOKiWtcUNRnzVCi3T-HzkacD-w-MUAKaQeUKNJkiKzKG0qH9nl3lr83AiLLyryfykVTUqkyPhKISmChLbJgz42Ne2WuKBDmM2wm6kLjmMK323rFTqS6yupvQHPb3xq51UT1yOkaV3FfCLd7tVBfjLXv1PnrkkS3ILSH5YVZNeYmu-CjwJF_leFQUA5BNqEiDpd6egVB22fSXA3I6Az_jMr2Nvg_4rt6FUE3E_st9aEXhNKyx3lYI72Lyg_pTp3phizQQ68Cdm7wN");'
+            ></div>
+          </div>
+        </header>
+        <div class="px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <div class="flex flex-wrap justify-between gap-3 p-4">
+              <div class="flex min-w-72 flex-col gap-3">
+                <p class="text-white tracking-light text-[32px] font-bold leading-tight">Track Your Trip</p>
+                <p class="text-[#a2c398] text-sm font-normal leading-normal">
+                  Choose your mode of transport and start tracking your journey to see real-time data on your environmental impact.
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3 p-4">
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Walking
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Cycling
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Electric Scooter
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Public Transport
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Electric Car
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Hybrid Car
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+              <label
+                class="text-sm font-medium leading-normal flex items-center justify-center rounded-xl border border-[#426039] px-4 h-11 text-white has-[:checked]:border-[3px] has-[:checked]:px-3.5 has-[:checked]:border-[#54d22d] relative cursor-pointer"
+              >
+                Gasoline Car
+                <input type="radio" class="invisible absolute" name="75e763f8-674a-4be7-985d-4887b3b62308" />
+              </label>
+            </div>
+            <div class="flex px-4 py-3 justify-center">
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 bg-[#54d22d] text-[#162013] text-base font-bold leading-normal tracking-[0.015em]"
+              >
+                <span class="truncate">Start Tracking</span>
+              </button>
+            </div>
+            <div class="flex px-4 py-3">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl object-cover"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5TYf_GCy9UUXSscJKlvq2XUtRuYiW0IxSRriJUC16-AA_I-WN3DeXHxJKZi6vVEi9xJF75ej-O1bks6EWHeD2-wUqOMRZw6S5z9B1lxJ1Ijg9q73i_W6DcRkLp3F9LzSND3oHysUfYT5oRzw8r_Vg2OGHF3kVWcfW2tH5L5XgZ4Cn8J3-ZzM2XrpZz8owmVvXjJX1GO-B2rsoHrtT3qxPZmzQxFVrGOBcxl9e6QZSw9Mpu6n65FRWTFiZnppCdpKIzQB89d5SLiEE");'
+              ></div>
+            </div>
+            <div class="flex flex-wrap gap-4 p-4">
+              <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-[#2e4328]">
+                <p class="text-white text-base font-medium leading-normal">Distance</p>
+                <p class="text-white tracking-light text-2xl font-bold leading-tight">0.0 km</p>
+              </div>
+              <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-[#2e4328]">
+                <p class="text-white text-base font-medium leading-normal">Emissions Avoided</p>
+                <p class="text-white tracking-light text-2xl font-bold leading-tight">0.0 kg</p>
+              </div>
+              <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-[#2e4328]">
+                <p class="text-white text-base font-medium leading-normal">Carbon Saved</p>
+                <p class="text-white tracking-light text-2xl font-bold leading-tight">0.0 kg</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
